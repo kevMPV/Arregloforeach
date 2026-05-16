@@ -1,0 +1,15 @@
+/workspaces/Arregloforeach/bin/Debug/net10.0/Arregloforeach
+/workspaces/Arregloforeach/bin/Debug/net10.0/Arregloforeach.deps.json
+/workspaces/Arregloforeach/bin/Debug/net10.0/Arregloforeach.runtimeconfig.json
+/workspaces/Arregloforeach/bin/Debug/net10.0/Arregloforeach.dll
+/workspaces/Arregloforeach/bin/Debug/net10.0/Arregloforeach.pdb
+/workspaces/Arregloforeach/obj/Debug/net10.0/Arregloforeach.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Arregloforeach/obj/Debug/net10.0/Arregloforeach.AssemblyInfoInputs.cache
+/workspaces/Arregloforeach/obj/Debug/net10.0/Arregloforeach.AssemblyInfo.cs
+/workspaces/Arregloforeach/obj/Debug/net10.0/Arregloforeach.csproj.CoreCompileInputs.cache
+/workspaces/Arregloforeach/obj/Debug/net10.0/Arregloforeach.sourcelink.json
+/workspaces/Arregloforeach/obj/Debug/net10.0/Arregloforeach.dll
+/workspaces/Arregloforeach/obj/Debug/net10.0/refint/Arregloforeach.dll
+/workspaces/Arregloforeach/obj/Debug/net10.0/Arregloforeach.pdb
+/workspaces/Arregloforeach/obj/Debug/net10.0/Arregloforeach.genruntimeconfig.cache
+/workspaces/Arregloforeach/obj/Debug/net10.0/ref/Arregloforeach.dll
